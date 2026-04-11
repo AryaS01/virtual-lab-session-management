@@ -17,24 +17,6 @@ export default function HomePage() {
         <Link to="/search" className="btn btn-primary" style={{ fontSize: 14 }}>
           ⟶ &nbsp; Search a Session
         </Link>
-
-        <div className="hero-cards">
-          <div className="hero-card">
-            <div className="hero-card-icon">🔍</div>
-            <div className="hero-card-title">Validate &amp; Search</div>
-            <div className="hero-card-desc">Enter your Session ID and Student ID to look up your lab record instantly.</div>
-          </div>
-          <div className="hero-card">
-            <div className="hero-card-icon">🛡️</div>
-            <div className="hero-card-title">Smart Business Rules</div>
-            <div className="hero-card-desc">Updates are only permitted when session status is <code style={{color:'var(--accent)'}}>scheduled</code>. Completed or cancelled sessions are locked.</div>
-          </div>
-          <div className="hero-card">
-            <div className="hero-card-icon">✏️</div>
-            <div className="hero-card-title">Controlled Updates</div>
-            <div className="hero-card-desc">Modify only permitted fields — experiment slot and lab module — with full server-side validation.</div>
-          </div>
-        </div>
       </div>
 
       <div className="container" style={{ paddingBottom: 60 }}>
@@ -73,9 +55,7 @@ export default function HomePage() {
               </tbody>
             </table>
           </div>
-          <p style={{ marginTop: 16, fontSize: 12, color: 'var(--text-muted)', fontFamily: 'var(--mono)' }}>
-            ⚡ Only <span style={{ color: 'var(--accent)' }}>scheduled</span> sessions allow field edits. Try all three statuses to see business rules in action.
-          </p>
+          
         </div>
       </div>
     </div>
